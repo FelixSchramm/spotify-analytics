@@ -101,9 +101,7 @@ Installation and run instructions will be added once the pipeline exists.
 
 | Path | Purpose |
 | --- | --- |
-| `CLAUDE.md`, `CLAUDE_CODING_RULES.md` | Project context and coding rules for Claude Code sessions |
-| `HANDOVER.md` | Current working state and work plan |
-| `docs/` | Documentation and handover archive |
+| `AGENTS.md`, `CODING_RULES.md` | Project context and coding rules for coding agents (`CLAUDE.md` points to `AGENTS.md`) |
 | `plans/` | Implementation plans (`YYYY-MM-DD_name.md`) |
 
 ## Roadmap
